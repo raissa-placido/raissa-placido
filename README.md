@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Raissa Plácido</h1>
-<h3 align="center">Full-Stack Software Developer and IT support</h3>
+<h3 align="center">Full-Stack Software Developer</h3>
 
 <h3>Who I am</h3>
 
-- 🔭 I am an undergraduate student studying Systems Analysis and Development at IFRN, and I currently work in user support.
+- 🔭 I am an undergraduate student studying Systems Analysis and Development at IFRN.
 - 🌱 I’m currently learning full-stack software development using tools such as the Django framework, Tailwind CSS, and databases like MySQL and PostgreSQL.
 
 
